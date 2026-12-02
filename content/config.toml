@@ -3,7 +3,7 @@ url = "https://janene-li.github.io"
 title = "Enhan Li"
 description = "Enhan Li is a Ph.D. student at HKU NICE Lab working on reliable and efficient LLM agents, networked AI systems, and LLM post-training."
 favicon = "/avatar.png"
-last_updated = "October 27, 2026"
+last_updated = "December 2, 2026"
 
 [author]
 name = "Enhan Li"
@@ -44,3 +44,9 @@ title = "Publications"
 type = "page"
 target = "publications"
 href = "/publications/"
+
+[[navigation]]
+title = "Teaching"
+type = "page"
+target = "teaching"
+href = "/teaching/"

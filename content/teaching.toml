@@ -1,0 +1,11 @@
+type = "card"
+title = "Teaching"
+description = "Teaching and MSc project mentoring at The University of Hong Kong."
+
+[[items]]
+title = "ARIN7600 — Artificial Intelligence Project"
+subtitle = "Project Mentor · MSc in Artificial Intelligence · The University of Hong Kong"
+date = "2026"
+content = """
+I mentored five student teams in the MSc(AI) capstone project course under the supervision of Prof. Hongyang Du. Their projects explored reliable and efficient LLM systems, including multi-agent coordination, agent harness design, failure diagnosis and recovery, and efficient inference.
+"""
