@@ -7,5 +7,13 @@ title = "ARIN7600 — Artificial Intelligence Project"
 subtitle = "项目指导 · 人工智能理学硕士 · 香港大学"
 date = "2026"
 content = """
-在Hongyang Du 教授的指导下，我参与了 MSc(AI) 毕业项目课程的指导工作，指导了五个学生团队。项目围绕可靠、高效的大语言模型系统展开，涵盖多智能体协作、智能体运行框架设计、故障诊断与恢复，以及高效推理。
+在 Hongyang Du 教授的指导下，我参与了 MSc(AI) 毕业项目课程的指导工作，指导了五个团队、共 18 位硕士生。项目围绕可靠、高效的大语言模型系统展开，涵盖多智能体协作、智能体运行框架设计、故障诊断与恢复，以及高效推理。
+
+**学生与项目**
+
+- **Distributed Multi-Agent Decision Making:** Tianhao Li, Renzhu Li, Leyi Li.
+- **Agent Harness Design and Optimization:** Zhiyao Xu, Chunjing Nie, Zihao Yin, Xu Li.
+- **Failure Diagnosis and Recovery in Multi-Agent Systems:** Shaokang He, Yutian Lei, Yang Hu, Yang Gao.
+- **LLM-Based Diagnosis for Collaborative Agents:** Bixi Zhang, Zhenyu Tu, Qirong Li, Tingting Wu.
+- **Verifier-Gated Cascades for Efficient LLM Inference:** Yuwei Hu, Shuxin Ma, Yuzheng Zhao.
 """
